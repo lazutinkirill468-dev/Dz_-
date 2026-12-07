@@ -1,0 +1,13 @@
+newmtl Material.022
+Ka 0.8 0.8 0.8
+Kd 0.62 0.62 0.62
+Ks 0.25 0.25 0.25
+Ns 42
+illum 2
+
+newmtl Material.023
+Ka 0.8 0.45 0.2
+Kd 0.86 0.29 0.02
+Ks 0.25 0.25 0.25
+Ns 42
+illum 2
